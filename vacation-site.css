@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    text-align: center;
+}
+header{
+    background-color: greenyellow;
+    padding: 25px;
+
+}
+ h1{
+    color:green;
+    text-align: center;
+    font-size: 80px;
+}
+header h1{
+    color:purple;
+}
+nav{
+    background-color: aqua;
+}
+ nav a{
+    display: inline-block;
+    text-decoration: none;
+    padding:10px 25px;
+    font-size: 20px;
+    color:red;
+}
+nav a:hover{
+    background-color: blueviolet;
+    color:aliceblue;
+}
+p{
+    font-size: 25px;
+    color:black;
+    margin-bottom: 10px;
+}
+button{
+    background-color: blue;
+    font-size: 18px;
+    padding: 10px 25px;
+    border: none;
+    margin: 10px;
+}
+.home-section{
+    padding: 50px;
+
+}
+.our-packages figure{
+    box-shadow:0 0 10px black;
+    width:300px;
+    display: inline-block;
+    padding: 10px;
+}
+.our-packages figure img{
+    width:100%;
+}
+.our-packages figure figcaption{
+    font-size: 30px;
+}
+.our-packages figure p{
+    font-size: 18px;
+}
+.main-footer{
+    background-color: brown;
+    color:white;
+}

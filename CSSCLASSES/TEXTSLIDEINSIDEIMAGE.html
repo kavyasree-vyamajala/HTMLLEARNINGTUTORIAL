@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+background: url("https://tse3.mm.bing.net/th/id/OIP.maRmWAtbtMMlYh6QKM_pIgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3") no-repeat center/cover;        }
+        .container{
+            border: 2px solid green;
+            width:450px;
+            height: 300px;
+            margin: 100px auto;
+            border-radius: 20px;
+            box-shadow:0 1px 10px black;
+            position: relative;
+            overflow: hidden;
+        }
+        .container img{
+            width:inherit;
+            height:inherit;
+            border-radius: 20px;
+            transform: translateX(30%);
+            transition: all 0.8s;
+
+        }
+        .container:hover img{
+            transform: translateX(0);
+        }
+        .container .content{
+            position:absolute;
+            top:0;
+            left:0;
+            width:50%;
+            height:47vh;
+            color:yellow;
+            background:linear-gradient(red,green,blue);
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 20px 0 0 10px;
+        }
+        .container:hover .content{
+            transform: translateX(-100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="C:\Users\manas\Downloads\god.jpg" alt="">
+    <div class="content">
+        <h1>God Bless You</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla labore aliquam voluptates nesciunt quo molestias esse in ipsa porro et?</p>
+    </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    nav{
+        margin:15px ;
+        padding:15px;
+        text-align: center;
+         background-color: aqua;
+        
+    }
+     nav a{
+        color:red;
+        
+       
+    }
+    #KeyUp{
+        background-color: blue;
+        margin:15px;
+        padding:15px;
+        color:white;
+    }
+
+</style>
+</head> 
+<body>    <nav>
+<a href="DOM Manipulation">DOM MANIPULATION</a>
+    </nav>
+<div>
+    <h2>Event Handling</h2>
+        <h1 id="msg-1"></h1>
+        <button onclick="printWishMessage('Good Morning Dear','limegreen')">GOOD MORNING</button>
+        <button onclick="printWishMessage('Good Afternoon Dear','red')">GOOD AFTERNOON</button>
+        <button onclick="printWishMessage('Good Evening Dear','yellow')">GOOD EVENING</button>
+        <button onclick="printWishMessage('Good Night Dear','deeppink')">GOOD NIGHT</button>
+    </div>
+
+    <div>
+<h2>Event Listeners</h2>
+<h1 id="msg-2"></h1>
+<button id="gm-1">GOOD MORNING</button>
+<button id="ga-1">GOOD AFTERNOON</button>
+<button id="ge-1">GOOD EVENING</button>
+<button id="gn-1">GOOD NIGHT</button>
+</div>
+
+<div id="KeyUp">
+    <h2>KeyUp Event</h2>
+    <h3>Type something...</h3>
+    <input type="text" id="myInput">
+    <p id="result"></p>
+</div>
+    <script src="app.js">
+       
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .gray-scale{
+            /*border: 5px solid black;*/
+            width:300px;
+            height: 450px;
+            margin: auto;
+            box-shadow: 0 5px  10px red;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .gray-scale img{
+            width: inherit;
+            height: inherit;
+            border-radius: 10px;
+            transition: all 0.8s;
+            filter: grayscale(100%);
+
+        }
+        .gray-scale:hover img{
+            transform: scale(1.2,1.2);
+            filter: grayscale(0%);
+
+        }
+        .curtain{
+            /*background-color: rgba(0,0,0,0.5);*/
+            position: absolute;
+            top: 0;
+            left: 0;
+            width:100%;
+            height: 100%;
+           transform:translateY(100%);
+            transition: all 0.8s;
+            
+        }
+        h1{
+            color:yellow;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+       /* .gray-scale:hover .curtain{
+            transform: translateY(0%);
+        }*/
+        .container{
+            /*border: 5px solid green;*/
+            width:400px;
+            height:300px;
+            margin:100px auto;
+            position: relative;
+            overflow: hidden;
+
+        }
+        .container img{
+            width:inherit;
+            height: inherit;
+            border-radius: 20px;
+            transition: all 0.8s;
+
+        }.container .content{
+    position: absolute;
+    top:0;
+    color:white;
+    background-color:aqua;
+    width:50%;
+    height:100%;
+    padding:10px;
+    box-sizing:border-box;
+    transform: perspective(400px) rotateY(90deg);
+    transform-origin:left;
+    transition:0.8s;
+}
+.container:hover img{
+    transform: scale(1.2,1.2);
+}
+
+.container:hover .content{
+    transform: perspective(400px) rotateY(0deg);
+}
+   /* .container .content-one{
+    position: absolute;
+    top:0;
+    color:white;
+    background-color:aqua;
+    width:50%;
+    height:100%;
+    padding:10px;
+    box-sizing:border-box;
+    transform: perspective(400px) rotateY(-90deg);
+    transform-origin:right;
+    transition:0.8s;
+}
+
+.container:hover .content-one{
+    transform: perspective(400px) rotateY(0deg);
+}
+*/
+    </style>
+</head>
+<body>
+    <div class="gray-scale">
+        <img src="C:\Users\manas\Downloads\god.jpg" alt="">
+        <div class="curtain">
+        <h1>Govinda</h1>
+
+    </div>
+
+    </div>
+    <div class="container">
+        <img src="https://wallpaperaccess.com/full/500317.jpg" alt="Garden night">
+        <div class="content">
+            <h1>Night Garden</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci aut ut iste velit voluptatem cumque officia reprehenderit repudiandae voluptatibus ex?</p>
+
+        </div>
+        <div class="content-one">
+            <h1>Night Garden</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci aut ut iste velit voluptatem cumque officia reprehenderit repudiandae voluptatibus ex?</p>
+
+        </div>
+    </div>
+    </body>
+</html>

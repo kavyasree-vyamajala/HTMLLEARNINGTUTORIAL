@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DOM Password Change</title>
+</head>
+
+<body>
+
+<h2>Change Password</h2>
+
+<label>Old Password</label>
+<input type="password" id="oldpass"><br><br>
+
+<label>New Password</label>
+<input type="password" id="newpass"><br><br>
+
+<label>Confirm Password</label>
+<input type="password" id="confirmpass"><br><br>
+
+<button id="btn">Change Password</button>
+
+<p id="message"></p>
+
+<script>
+
+document.getElementById("btn").addEventListener("click", function(){
+
+    let oldpassword = document.getElementById("oldpass").value;
+    let newpassword = document.getElementById("newpass").value;
+    let confirmpassword = document.getElementById("confirmpass").value;
+
+    if(oldpassword === ""){
+        document.getElementById("message").innerHTML = "Enter old password";
+    }
+    else if(newpassword.length < 6){
+        document.getElementById("message").innerHTML = "Password must be at least 6 characters";
+    }
+    else if(newpassword !== confirmpassword){
+        document.getElementById("message").innerHTML = "Passwords do not match";
+    }
+    else{
+        document.getElementById("message").innerHTML = "Password changed successfully";
+    }
+
+});
+
+</script>
+
+</body>
+</html>
